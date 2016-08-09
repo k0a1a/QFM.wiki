@@ -14,3 +14,5 @@ programing attiny with arduino: http://highlowtech.org/?p=1695
 atmega chips comparison: https://en.wikipedia.org/wiki/Atmel_AVR_ATtiny_comparison_chart
 
 TinySafeBoot - http://jtxp.org/tech/tinysafeboot_en.htm
+
+Attiny to ISP - http://tomscircuits.blogspot.co.at/2013/05/howto-isp-p2.html
