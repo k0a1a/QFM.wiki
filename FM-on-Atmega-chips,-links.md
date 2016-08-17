@@ -20,3 +20,5 @@ Attiny to ISP - http://tomscircuits.blogspot.co.at/2013/05/howto-isp-p2.html
 Attiny85 sanity check - https://github.com/yuvadm/attiny85-blink
 
 Fuse calculator - http://www.engbedded.com/fusecalc
+
+Coil calculator http://toroids.info/T37-6.php
