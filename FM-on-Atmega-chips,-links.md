@@ -22,3 +22,7 @@ Attiny85 sanity check - https://github.com/yuvadm/attiny85-blink
 Fuse calculator - http://www.engbedded.com/fusecalc
 
 Coil calculator http://toroids.info/T37-6.php
+
+Simple AM receiver - http://www.circuitdiagram.org/simple-am-receiver.html
+
+RF detector - http://www.homemade-circuits.com/2012/01/how-to-make-cell-phone-rf-signal.html
