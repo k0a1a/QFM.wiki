@@ -1,4 +1,4 @@
-rediculously simple: http://www.swharden.com/wp/2011-08-06-ridiculously-simple-avr-mcu-am-radio-transmitter/
+ridiculously simple: http://www.swharden.com/wp/2011-08-06-ridiculously-simple-avr-mcu-am-radio-transmitter/
 
 tx and rx examples: http://extremeelectronics.co.in/avr-tutorials/rf-communication-between-microcontrollers-%E2%80%93-part-iii/
 
