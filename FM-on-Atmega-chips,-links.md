@@ -26,3 +26,7 @@ Coil calculator http://toroids.info/T37-6.php
 Simple AM receiver - http://www.circuitdiagram.org/simple-am-receiver.html
 
 RF detector - http://www.homemade-circuits.com/2012/01/how-to-make-cell-phone-rf-signal.html
+
+good thread on rx tx - http://electronics.stackexchange.com/questions/42923/what-do-i-need-for-a-basic-rf-circuit/42937#42937
+
+simple am receiver circuits - http://www.electroschematics.com/9043/am-receiver-circuit http://www.electroschematics.com/601/2-transistor-radio-receiver http://www.electroschematics.com/3043/mini-am-radio-circuit/
